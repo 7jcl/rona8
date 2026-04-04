@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صالون رونق الجمال</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f8f0f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .register-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #d63384;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #d63384;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #b02a6b;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="register-box">
+    <h2>إنشاء حساب جديد</h2>
+
+    <form action="register.php" method="POST">
+
+        <!-- اسم المستخدم -->
+        <input type="text" name="username" placeholder="اسم المستخدم" required>
+
+        <!-- البريد الإلكتروني -->
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+
+        <!-- كلمة المرور -->
+        <input type="password" name="password" placeholder="كلمة المرور" required>
+
+        <!-- تأكيد كلمة المرور -->
+        <input type="password" name="confirm_password" placeholder="تأكيد كلمة المرور" required>
+
+        <!-- زر التسجيل -->
+        <button type="submit">تسجيل</button>
+
+    </form>
+
+    <p style="text-align:center; margin-top:10px;">
+        عندك حساب؟ 
+        <a href="login.html">تسجيل الدخول</a>
+    </p>
+
+</div>
+
+</body>
+</html>
